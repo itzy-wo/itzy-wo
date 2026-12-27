@@ -75,15 +75,11 @@ An AI-powered text simplification application supporting English, Hindi, and Mar
 
 ---
 
-## 📊 GitHub Dashboard
+## 🎀 GitHub Dashboard
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=itzy-wo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itzy-wo&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=itzy-wo&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=itzy-wo&show_icons=true&bg_color=0D0B10&title_color=D99AB8&text_color=E8DCE4&icon_color=C78AA8&border_color=382637" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itzy-wo&layout=compact&bg_color=0D0B10&title_color=D99AB8&text_color=E8DCE4&border_color=382637" height="165" />
 </p>
 
 ---
