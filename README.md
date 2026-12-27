@@ -14,7 +14,7 @@ I enjoy exploring how data tells stories, how machines learn patterns, and how A
 
 Currently somewhere between debugging code, experimenting with AI, and asking:
 
-*"Okay, but how does this actually work?"* ☕
+*"Okay, but how does this actually work?"* 
 
 ---
 
