@@ -87,7 +87,7 @@ An AI-powered text simplification application supporting English, Hindi, and Mar
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=itzy-wo&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+  <img src="https://gitshine.com/trophy?username=itzy-wo&theme=flat&no-frame=true&no-bg=true&column=6" width="100%" />
 </p>
 
 ---
